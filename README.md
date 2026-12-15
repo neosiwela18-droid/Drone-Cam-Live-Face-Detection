@@ -1,5 +1,5 @@
 # Drone Cam Live Face Detection — Code Explanation
-
+## This Md file is 100% ai BTW
 This script connects to a drone's RTSP video stream, keeps the connection alive with UDP heartbeats, saves one frame per second, and compares faces in those frames against a reference face using DeepFace's ArcFace embeddings and cosine distance.
 
 ## 1. Imports and reference face
